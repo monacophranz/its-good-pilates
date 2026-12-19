@@ -109,15 +109,11 @@ const texts = {
       facts: [
         {
           label: "Zertifiziert",
-          /* Mehrere Zertifikate: jede Zeile wird untereinander angezeigt */
-          value: [
-            "Fully Certified STOTT PILATES® Instructor",
-            "SPINEFITTER® by SISSEL® Trainerin",
-          ],
+          value: "Fully Certified STOTT PILATES® Instructor",
         },
         {
           label: "Geräte",
-          value: "Mat · Reformer · Cadillac · Chair · Barrels",
+          value: "Mat · Reformer · Cadillac · Chair · Barrels · SPINEFITTER®\u00a0by\u00a0SISSEL®",
         },
         { label: "Lizenz", value: "KEEP IN MOTION Mat Classic Lizenz" },
         { label: "Mitglied", value: "DPV — Deutscher Pilates Verband" },
@@ -289,14 +285,11 @@ const texts = {
       facts: [
         {
           label: "Certified",
-          value: [
-            "Fully Certified STOTT PILATES® Instructor",
-            "Certified SPINEFITTER® by SISSEL® Instructor",
-          ],
+          value: "Fully Certified STOTT PILATES® Instructor",
         },
         {
           label: "Apparatus",
-          value: "Mat · Reformer · Cadillac · Chair · Barrels",
+          value: "Mat · Reformer · Cadillac · Chair · Barrels · SPINEFITTER®\u00a0by\u00a0SISSEL®",
         },
         { label: "License", value: "KEEP IN MOTION mat classic license" },
         { label: "Member", value: "DPV — Deutscher Pilates Verband" },

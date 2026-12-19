@@ -113,9 +113,14 @@ const texts = {
         },
         {
           label: "Geräte",
-          value: "Mat · Reformer · Cadillac · Chair · Barrels · SPINEFITTER®\u00a0by\u00a0SISSEL®",
+          value:
+            "Mat\u00a0· Reformer\u00a0· Cadillac\u00a0· Chair\u00a0· Barrels\u00a0· Konnector®\u00a0· SPINEFITTER®\u00a0by\u00a0SISSEL®",
         },
-        { label: "Lizenz", value: "KEEP IN MOTION Mat Classic Lizenz" },
+        {
+          label: "Lizenz",
+          value:
+            "keep\u00a0in\u00a0motion\u00a0PILATES® CLASSIC Lizenz für Matwork",
+        },
         { label: "Mitglied", value: "DPV — Deutscher Pilates Verband" },
       ] as Fact[],
     },
@@ -289,9 +294,14 @@ const texts = {
         },
         {
           label: "Apparatus",
-          value: "Mat · Reformer · Cadillac · Chair · Barrels · SPINEFITTER®\u00a0by\u00a0SISSEL®",
+          value:
+            "Mat\u00a0· Reformer\u00a0· Cadillac\u00a0· Chair\u00a0· Barrels\u00a0· Konnector®\u00a0· SPINEFITTER®\u00a0by\u00a0SISSEL®",
         },
-        { label: "License", value: "KEEP IN MOTION mat classic license" },
+        {
+          label: "License",
+          value:
+            "keep\u00a0in\u00a0motion\u00a0PILATES® CLASSIC Matwork License",
+        },
         { label: "Member", value: "DPV — Deutscher Pilates Verband" },
       ] as Fact[],
     },

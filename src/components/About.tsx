@@ -43,9 +43,17 @@ export default function About() {
                 <span className="text-xs tracking-[0.15em] uppercase text-muted-foreground font-body w-20 shrink-0 pt-0.5">
                   {fact.label}
                 </span>
-                <span className="text-sm text-foreground font-body">
-                  {fact.value}
-                </span>
+                {Array.isArray(fact.value) ? (
+                  <span className="text-sm text-foreground font-body flex flex-col gap-2.5">
+                    {fact.value.map((line) => (
+                      <span key={line}>{line}</span>
+                    ))}
+                  </span>
+                ) : (
+                  <span className="text-sm text-foreground font-body">
+                    {fact.value}
+                  </span>
+                )}
               </div>
             ))}
           </div>

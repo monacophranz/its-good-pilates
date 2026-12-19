@@ -61,6 +61,9 @@ export type Package = {
 
 type Detail = { label: string; value: string; href?: string };
 
+/** Eintrag in der Faktenliste "Über mich" — value darf mehrere Zeilen haben */
+type Fact = { label: string; value: string | string[] };
+
 type Field = {
   id: "name" | "email";
   label: string;
@@ -106,7 +109,11 @@ const texts = {
       facts: [
         {
           label: "Zertifiziert",
-          value: "Fully Certified STOTT PILATES® Instructor",
+          /* Mehrere Zertifikate: jede Zeile wird untereinander angezeigt */
+          value: [
+            "Fully Certified STOTT PILATES® Instructor",
+            "SPINEFITTER® by SISSEL® Trainerin",
+          ],
         },
         {
           label: "Geräte",
@@ -114,7 +121,7 @@ const texts = {
         },
         { label: "Lizenz", value: "KEEP IN MOTION Mat Classic Lizenz" },
         { label: "Mitglied", value: "DPV — Deutscher Pilates Verband" },
-      ],
+      ] as Fact[],
     },
 
     method: {
@@ -282,7 +289,10 @@ const texts = {
       facts: [
         {
           label: "Certified",
-          value: "Fully Certified STOTT PILATES® Instructor",
+          value: [
+            "Fully Certified STOTT PILATES® Instructor",
+            "Certified SPINEFITTER® by SISSEL® Instructor",
+          ],
         },
         {
           label: "Apparatus",
@@ -290,7 +300,7 @@ const texts = {
         },
         { label: "License", value: "KEEP IN MOTION mat classic license" },
         { label: "Member", value: "DPV — Deutscher Pilates Verband" },
-      ],
+      ] as Fact[],
     },
 
     method: {
